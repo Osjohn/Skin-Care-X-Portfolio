@@ -39,3 +39,8 @@ The workflow cuts down on manual inbox sorting and gives staff a draft to edit. 
 **Tools:** n8n, Gmail, Google Sheets, and Gemini.
 
 This repository documents the demo. A client rollout would connect the client's own inbox, spreadsheet, and Gemini account, then verify the approval and send flow with an internal test.
+
+## Screenshots
+
+- [n8n intake and reviewed reply workflows](screenshots/n8n-workflows.png)
+- [Google Sheets email log and reply review](screenshots/email-log.png)
